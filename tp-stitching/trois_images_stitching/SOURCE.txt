@@ -1,0 +1,3 @@
+Photos de test OpenCV : https://github.com/opencv/opencv_extra/tree/4.x/testdata/stitching
+boat1.jpg : gauche ; boat2.jpg : centre ; boat3.jpg : droite.
+Images redimensionnées à 1200 x 800 pixels pour faciliter le test.
